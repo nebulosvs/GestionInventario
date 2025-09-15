@@ -1,0 +1,20 @@
+<actions>
+  <action>
+    <actionName>run</actionName>
+    <goals>
+      <goal>process-classes</goal>
+      <goal>org.codehaus.mojo:exec-maven-plugin:3.3.0:java</goal>
+    </goals>
+    <properties>
+      <exec.mainClass>prograsof.gestioninventario.GestionInventario</exec.mainClass>
+      <exec.args.merged>false</exec.args.merged>
+    </properties>
+  </action>
+  <action>
+    <actionName>test</actionName>
+    <goals>
+      <goal>test</goal>
+    </goals>
+  </action>
+</actions>
+
